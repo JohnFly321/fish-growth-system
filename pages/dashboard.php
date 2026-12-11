@@ -80,10 +80,9 @@ include __DIR__ . '/../includes/sidebar.php';
     <div class="card-body p-4 p-md-5">
         <div class="row align-items-center">
             <div class="col-lg-8">
-                <h2 class="fw-bold mb-2">Welcome back, <?= htmlspecialchars(getCurrentUserName()) ?> 👋</h2>
+                <h2 class="fw-bold mb-2">Good to see you, <?= htmlspecialchars(getCurrentUserName()) ?></h2>
                 <p class="mb-4" style="color: rgba(255,255,255,0.9);">
-                    Monitor your ponds, calculate precise feed rations and track fish growth
-                    from one central dashboard.
+                    Review pond activity, work out feed amounts and keep track of fish growth.
                 </p>
                 <a href="<?= BASE_URL ?>/pages/calculator.php" class="btn btn-light fw-bold">
                     <i class="fa-solid fa-calculator me-2"></i>Calculate Feed Ration

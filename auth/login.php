@@ -261,22 +261,6 @@ $csrf = generateCSRFToken();
             user-select: none;
         }
 
-        .demo-box {
-            background: #f0fdfa;
-            border: 1px solid #99f6e4;
-            color: #115e59;
-            border-radius: 16px;
-            padding: 14px 16px;
-            font-size: 14px;
-        }
-
-        .footer-note {
-            color: #94a3b8;
-            font-size: 13px;
-            margin-top: 28px;
-            text-align: center;
-        }
-
         @media (max-width: 991px) {
             .brand-panel {
                 min-height: auto;
@@ -324,29 +308,27 @@ $csrf = generateCSRFToken();
                         </div>
 
                         <h1 class="brand-title">
-                            Fish Growth Optimization and Feed Ration System
+                            Fish Farm Management System
                         </h1>
 
                         <p class="brand-text">
-                            A web-based decision support system for managing fish batches,
-                            calculating daily feed ration, monitoring growth records and producing
-                            useful farm reports.
+                            Manage your ponds, fish batches, feeding records and farm reports in one place.
                         </p>
 
                         <div class="feature-list">
                             <div class="feature-item">
                                 <i class="fa-solid fa-calculator"></i>
-                                <span>Automated feed ration calculation</span>
+                                <span>Feed ration calculator</span>
                             </div>
 
                             <div class="feature-item">
                                 <i class="fa-solid fa-database"></i>
-                                <span>Centralized records for ponds, species and feeding logs</span>
+                                <span>Pond, species and feeding records</span>
                             </div>
 
                             <div class="feature-item">
                                 <i class="fa-solid fa-chart-line"></i>
-                                <span>Growth trend and FCR reporting</span>
+                                <span>Fish growth and feed reports</span>
                             </div>
                         </div>
                     </div>
@@ -361,9 +343,9 @@ $csrf = generateCSRFToken();
 
             <div class="col-lg-6">
                 <div class="login-form-panel">
-                    <h2 class="form-heading">Welcome Back</h2>
+                    <h2 class="form-heading">Sign in</h2>
                     <p class="form-subtitle">
-                        Sign in to access the management dashboard.
+                        Enter your account details to continue.
                     </p>
 
                     <?php if ($flash): ?>
@@ -431,15 +413,6 @@ $csrf = generateCSRFToken();
                         </button>
                     </form>
 
-                    <div class="demo-box mt-4">
-                        <div class="fw-bold mb-1"></div>
-                        <div></div>
-                        <div></div>
-                    </div>
-
-                    <div class="footer-note">
-                        Secure login protected with session control and CSRF token.
-                    </div>
                 </div>
             </div>
         </div>

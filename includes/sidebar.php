@@ -18,7 +18,7 @@ function navActive($fileName, $current) {
         </div>
         <div class="brand-text">
             <span class="brand-name">FishGrow</span>
-            <span class="brand-sub">Feed Ration System</span>
+            <span class="brand-sub">Farm Management</span>
         </div>
     </div>
 

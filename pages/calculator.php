@@ -190,7 +190,7 @@ include __DIR__ . '/../includes/sidebar.php';
 <div class="page-header">
     <div>
         <h2>Feed Ration Calculator</h2>
-        <p>Compute the optimal daily feed for a batch based on biomass, growth stage and water temperature.</p>
+        <p>Calculate a daily feed amount using the batch's biomass, growth stage and water temperature.</p>
     </div>
 </div>
 
@@ -295,7 +295,7 @@ include __DIR__ . '/../includes/sidebar.php';
                 </div>
 
                 <div class="text-center p-4 rounded-4 mb-4" style="background:linear-gradient(135deg,var(--primary),var(--secondary));color:#fff;">
-                    <div style="font-size:14px;opacity:0.9;">Recommended Daily Ration</div>
+                    <div style="font-size:14px;opacity:0.9;">Calculated Daily Ration</div>
                     <div style="font-size:44px;font-weight:800;line-height:1.1;">
                         <?= number_format($result['daily_ration'], 2) ?> kg
                     </div>
