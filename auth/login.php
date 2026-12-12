@@ -334,9 +334,7 @@ $csrf = generateCSRFToken();
                     </div>
 
                     <div>
-                        <small>
-                            Department of Computer Science, The Polytechnic, Ibadan
-                        </small>
+                        <small>Manage farm records, feeding activity, and growth reports in one place.</small>
                     </div>
                 </div>
             </div>
@@ -412,6 +410,9 @@ $csrf = generateCSRFToken();
                             Sign In
                         </button>
                     </form>
+                    <p class="text-center small text-muted mt-3 mb-0">
+                        <a href="<?= BASE_URL ?>/about.php">About Fish Growth System</a>
+                    </p>
 
                 </div>
             </div>
